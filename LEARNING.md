@@ -63,6 +63,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-11-18 | 05-nlp-foundations-to-advanced/06-named-entity-recognition | 3/3 | Chose sequential order for rest of Phase 5. Saw DRUG/O can't split adjacent drugs (needs B); all 4 clinical word shapes right (MRSA XXXX, q8h xdx); linked suffix_3 to word2vec co-occurrence instead of fastText char n-grams |
 | 2026-11-19 | 05-nlp-foundations-to-advanced/07-pos-tagging-parsing | 3/3 | Said POS is judged from neighbors' tags (= HMM transitions); thought MFT baseline uses previous tag (it ignores context; unseen -> global most-common tag NOUN); correctly saw HMM over-trusting single seen AUX->ADJ transition |
 | 2026-11-19 | 05-nlp-foundations-to-advanced/08-cnns-rnns-for-text | 3/3 | Warm-up: confused dependency parse with constituency tree. Thought max-pool position invariance is a drawback (it's a benefit for classification; limitation is beyond filter width); got 1.1^100~1e4 but said 'forgets' (it explodes -> NaN, clip). Asked: are CNN/RNN for next-word prediction (architecture vs objective), Transformer overview, CNN and TextCNN uses |
+| 2026-11-29 | 05-nlp-foundations-to-advanced/09-sequence-to-sequence | 3/3 | Understood bottleneck (decoder can't see source); computed greedy 0.15 vs beam 0.36 correctly; linked exposure bias to train/inference mismatch |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
