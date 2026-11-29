@@ -66,6 +66,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-11-29 | 05-nlp-foundations-to-advanced/09-sequence-to-sequence | 3/3 | Understood bottleneck (decoder can't see source); computed greedy 0.15 vs beam 0.36 correctly; linked exposure bias to train/inference mismatch |
 | 2026-11-29 | 05-nlp-foundations-to-advanced/10-attention-mechanism | 3/3 | Needed a step-by-step re-explanation (decoder re-reads all encoder states every step); said attention for 'MRSA' in 'bacteremia due to MRSA' lands on word 1 (it's word 4) and unsure how reordering works; computed dot scores 0.52/0.24 and weight shift correctly; asked how decoder state is determined (GRU state from prev state + prev token + context, learned) |
 | 2026-11-29 | 05-nlp-foundations-to-advanced/11-machine-translation | 3/3 | Warm-up: picked independent Q/K/V projections for classical attention (that's self-attention; classical K=V=encoder states). Proposed pivot translation for zh->th (NLLB is direct via shared encoder space); vague on why paraphrase gets BLEU 0 (geometric mean of n-gram precisions, zero 3/4-gram) |
+| 2026-11-29 | 05-nlp-foundations-to-advanced/12-text-summarization | 3/3 | Saw extractive can't link vanco->dapto switch to AKI (TextRank on clinical note picked 2 vancomycin sentences, missed MRSA/Cr/culture-negative); named hallucination as abstractive risk |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
