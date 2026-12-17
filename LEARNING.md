@@ -69,6 +69,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-11-29 | 05-nlp-foundations-to-advanced/12-text-summarization | 3/3 | Saw extractive can't link vanco->dapto switch to AKI (TextRank on clinical note picked 2 vancomycin sentences, missed MRSA/Cr/culture-negative); named hallucination as abstractive risk |
 | 2026-12-02 | 05-nlp-foundations-to-advanced/13-question-answering | 3/3 | Saw closed-book risk on rare facts (cefiderocol CRRT) and that wrong retrieval (cefepime) makes reader answer wrong drug -> measure retrieval first; explained toy retriever ranking iPod above iPhone via shared 'was released' (no IDF) |
 | 2026-12-03 | 05-nlp-foundations-to-advanced/14-information-retrieval-search | 3/3 | Warm-up: picked bigger context window for squad2 (it adds unanswerable questions). Swapped BM25 vs dense: said BM25 for hvKP vs full name (no shared tokens -> dense) and dense for blaKPC-2/blaNDM-1 (exact IDs -> BM25); RRF ordering right but decimals off; asked what SPLADE is |
+| 2026-12-18 | 05-nlp-foundations-to-advanced/15-topic-modeling | 3/3 | Warm-up BM25-vs-dense review item now correct. LDA mixture vs BERTopic single cluster right; picked BERTopic for short IC incident notes. Spotted junk topic (the/s/p) fix; unsure why LDA misgrouped -- 'cut' polysemy and AI docs sharing no words in a 9-doc corpus |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
@@ -78,4 +79,4 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 - 05-nlp-foundations-to-advanced/02-bag-of-words-tfidf — TF-IDF weighted embedding = weighted average of token embeddings using TF-IDF scores as weights; sklearn stop_words='english' deletes negations (no/not/without)
 - 05-nlp-foundations-to-advanced/04-glove-fasttext-subword — pick fastText over GloVe for OOV-heavy text (misspellings, new drug names, morphologically rich languages); word2vec embedding = W (center table), not W'
 - 05-nlp-foundations-to-advanced/10-attention-mechanism — classical attention: Q = decoder state, K = V = encoder states (same tensor); separate Q/K/V projections are Transformer self-attention
-- 05-nlp-foundations-to-advanced/14-information-retrieval-search — BM25 for exact identifiers (gene names, codes, versions); dense for paraphrase/abbreviation vs full name; hybrid for both
+- 05-nlp-foundations-to-advanced/14-information-retrieval-search — BM25 for exact identifiers (gene names, codes, versions); dense for paraphrase/abbreviation vs full name; hybrid for both (answered correctly in 2026-12-15 warm-up)
