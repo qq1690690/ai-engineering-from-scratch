@@ -71,6 +71,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-12-03 | 05-nlp-foundations-to-advanced/14-information-retrieval-search | 3/3 | Warm-up: picked bigger context window for squad2 (it adds unanswerable questions). Swapped BM25 vs dense: said BM25 for hvKP vs full name (no shared tokens -> dense) and dense for blaKPC-2/blaNDM-1 (exact IDs -> BM25); RRF ordering right but decimals off; asked what SPLADE is |
 | 2026-12-18 | 05-nlp-foundations-to-advanced/15-topic-modeling | 3/3 | Warm-up BM25-vs-dense review item now correct. LDA mixture vs BERTopic single cluster right; picked BERTopic for short IC incident notes. Spotted junk topic (the/s/p) fix; unsure why LDA misgrouped -- 'cut' polysemy and AI docs sharing no words in a 9-doc corpus |
 | 2026-12-20 | 05-nlp-foundations-to-advanced/16-text-generation-pre-transformer | 3/3 | Warm-up: read HDBSCAN -1 as main topic (it's outliers). Got zero-count -> sentence prob 0; asked what backoff means; unsure what 'bigram memory' meant until step-by-step trace of 'the cat chased the ran' |
+| 2026-12-20 | 05-nlp-foundations-to-advanced/17-chatbots-rule-to-neural | 3/3 | Routed stop-meropenem/policy/CRKP-advice to rule/retrieval/agent correctly; keyword destructive-router check caught only 'discontinue' miss, not Chinese '停掉' (false negative) or 'cancellation' (false positive) |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
