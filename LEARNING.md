@@ -73,6 +73,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-12-20 | 05-nlp-foundations-to-advanced/16-text-generation-pre-transformer | 3/3 | Warm-up: read HDBSCAN -1 as main topic (it's outliers). Got zero-count -> sentence prob 0; asked what backoff means; unsure what 'bigram memory' meant until step-by-step trace of 'the cat chased the ran' |
 | 2026-12-20 | 05-nlp-foundations-to-advanced/17-chatbots-rule-to-neural | 3/3 | Routed stop-meropenem/policy/CRKP-advice to rule/retrieval/agent correctly; keyword destructive-router check caught only 'discontinue' miss, not Chinese '停掉' (false negative) or 'cancellation' (false positive) |
 | 2026-12-20 | 05-nlp-foundations-to-advanced/18-multilingual-nlp | 3/3 | Explained zero-shot transfer via shared meaning space; picked Mandarin over English as source for Taiwanese Hokkien; asked for a tokenizer recap; fertility calc 1.2 vs 2.5 tokens/char right (named speed, missed cost until prompted) |
+| 2026-12-22 | 05-nlp-foundations-to-advanced/19-subword-tokenization | 3/3 | Picked SentencePiece for zh-en clinical notes and tiktoken for GPT cost estimate; asked for a step-by-step BPE re-explanation (walked -omycin merges); emoji = bytes count right, vague on ZWJ sequence |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
