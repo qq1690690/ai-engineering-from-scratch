@@ -77,6 +77,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-12-26 | 05-nlp-foundations-to-advanced/20-structured-outputs-constrained-decoding | 3/3 | Warm-up: described Unigram as greedy merging (that's BPE; Unigram prunes big->small). Spotted answer-before-reasoning premature commitment; asked for each pitfall explained (recursion, huge enum, strict regex/no null, field order, JSON mode w/o schema) |
 | 2026-12-26 | 05-nlp-foundations-to-advanced/21-nli-textual-entailment | 3/3 | Labeled all 3 discharge-summary claims as entailment (2 was contradiction: 'whole course vanco' vs switch; 3 neutral = fabricated, the key hallucination case); saw toy NLI misses paraphrase and negation shortcut on 'No evidence of pneumonia'; asked what zero-shot means |
 | 2026-12-26 | 05-nlp-foundations-to-advanced/22-embedding-models-deep-dive | 3/3 | Picked sparse for blaKPC-2/blaNDM-1 query (BM25-vs-dense review item correct again); asked for storage math (500k x 1536 x 4B ~3.1 GB; Matryoshka 256 ~512 MB; +int8 ~128 MB) |
+| 2026-12-26 | 05-nlp-foundations-to-advanced/23-chunking-strategies-rag | 3/3 | Warm-up: picked mean-pooled cosine for ColBERT (that's dense; ColBERT = MaxSim). Saw split table makes both halves unretrievable; chose parent-document (helps) where contextual retrieval best rescues the numbers-only chunk |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
@@ -89,3 +90,4 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 - 05-nlp-foundations-to-advanced/14-information-retrieval-search — BM25 for exact identifiers (gene names, codes, versions); dense for paraphrase/abbreviation vs full name; hybrid for both (answered correctly in 2026-12-15 warm-up)
 - 05-nlp-foundations-to-advanced/19-subword-tokenization — BPE merges small->big by frequency; WordPiece merges by likelihood gain; Unigram starts big and prunes tokens whose removal least hurts likelihood
 - 05-nlp-foundations-to-advanced/21-nli-textual-entailment — for hallucination checks, anything not entailed is a problem: contradiction = wrong, neutral = unsupported/fabricated
+- 05-nlp-foundations-to-advanced/22-embedding-models-deep-dive — ColBERT multi-vector scores by MaxSim (each query token's best-matching doc token, summed); mean-pooled single vector is dense
