@@ -39,6 +39,16 @@ Build goal: 還不確定（not sure yet）.
 
 Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area scored 0/2.
 
+## Quiz format
+
+Measured 2026-12-26: in Phase 5 quizzes the correct option is the longest one in 225/232 questions (97%), so picking the longest option scores ~97% without understanding. From 5-25 on, every scored quiz question is run as:
+
+1. Open answer first: question only, no options; the learner answers in one sentence.
+2. Then options, rewritten by the tutor to similar lengths so length gives nothing away.
+3. Score by the open answer; the multiple-choice pick is secondary.
+
+Scores logged before 5-25 likely overstate understanding; the open-ended check/prediction answers in the notes column are the better signal.
+
 ## Progress log
 | Date | Lesson | Quiz | Note |
 |------|--------|------|------|
