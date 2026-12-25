@@ -78,6 +78,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-12-26 | 05-nlp-foundations-to-advanced/21-nli-textual-entailment | 3/3 | Labeled all 3 discharge-summary claims as entailment (2 was contradiction: 'whole course vanco' vs switch; 3 neutral = fabricated, the key hallucination case); saw toy NLI misses paraphrase and negation shortcut on 'No evidence of pneumonia'; asked what zero-shot means |
 | 2026-12-26 | 05-nlp-foundations-to-advanced/22-embedding-models-deep-dive | 3/3 | Picked sparse for blaKPC-2/blaNDM-1 query (BM25-vs-dense review item correct again); asked for storage math (500k x 1536 x 4B ~3.1 GB; Matryoshka 256 ~512 MB; +int8 ~128 MB) |
 | 2026-12-26 | 05-nlp-foundations-to-advanced/23-chunking-strategies-rag | 3/3 | Warm-up: picked mean-pooled cosine for ColBERT (that's dense; ColBERT = MaxSim). Saw split table makes both halves unretrievable; chose parent-document (helps) where contextual retrieval best rescues the numbers-only chunk |
+| 2026-12-26 | 05-nlp-foundations-to-advanced/24-coreference-resolution | 3/3 | Resolved 'She' -> ID consultant correctly; thought pure recency rule would also be right (nearest noun is meropenem; only person-constrained recency works) |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
