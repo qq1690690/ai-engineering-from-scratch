@@ -75,6 +75,7 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 | 2026-12-20 | 05-nlp-foundations-to-advanced/18-multilingual-nlp | 3/3 | Explained zero-shot transfer via shared meaning space; picked Mandarin over English as source for Taiwanese Hokkien; asked for a tokenizer recap; fertility calc 1.2 vs 2.5 tokens/char right (named speed, missed cost until prompted) |
 | 2026-12-22 | 05-nlp-foundations-to-advanced/19-subword-tokenization | 3/3 | Picked SentencePiece for zh-en clinical notes and tiktoken for GPT cost estimate; asked for a step-by-step BPE re-explanation (walked -omycin merges); emoji = bytes count right, vague on ZWJ sequence |
 | 2026-12-26 | 05-nlp-foundations-to-advanced/20-structured-outputs-constrained-decoding | 3/3 | Warm-up: described Unigram as greedy merging (that's BPE; Unigram prunes big->small). Spotted answer-before-reasoning premature commitment; asked for each pitfall explained (recursion, huge enum, strict regex/no null, field order, JSON mode w/o schema) |
+| 2026-12-26 | 05-nlp-foundations-to-advanced/21-nli-textual-entailment | 3/3 | Labeled all 3 discharge-summary claims as entailment (2 was contradiction: 'whole course vanco' vs switch; 3 neutral = fabricated, the key hallucination case); saw toy NLI misses paraphrase and negation shortcut on 'No evidence of pneumonia'; asked what zero-shot means |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
@@ -86,3 +87,4 @@ Note: Phase 5 is marked Review (not Skip) because the NLP & Transformers area sc
 - 05-nlp-foundations-to-advanced/10-attention-mechanism — classical attention: Q = decoder state, K = V = encoder states (same tensor); separate Q/K/V projections are Transformer self-attention
 - 05-nlp-foundations-to-advanced/14-information-retrieval-search — BM25 for exact identifiers (gene names, codes, versions); dense for paraphrase/abbreviation vs full name; hybrid for both (answered correctly in 2026-12-15 warm-up)
 - 05-nlp-foundations-to-advanced/19-subword-tokenization — BPE merges small->big by frequency; WordPiece merges by likelihood gain; Unigram starts big and prunes tokens whose removal least hurts likelihood
+- 05-nlp-foundations-to-advanced/21-nli-textual-entailment — for hallucination checks, anything not entailed is a problem: contradiction = wrong, neutral = unsupported/fabricated
