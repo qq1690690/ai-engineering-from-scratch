@@ -20,7 +20,7 @@ Build goal: 還不確定（not sure yet）.
 | 2 | ML Fundamentals | Skip | -- |
 | 3 | Deep Learning Core | Done | 15 |
 | 4 | Computer Vision | Skip | -- |
-| 5 | NLP — Foundations to Advanced | Review | 30 |
+| 5 | NLP — Foundations to Advanced | Done | 30 |
 | 6 | Speech & Audio | Skip | -- |
 | 7 | Transformers Deep Dive | Do | 14 |
 | 8 | Generative AI | Do | 14 |
@@ -93,6 +93,7 @@ Scores logged before 5-25 likely overstate understanding; the open-ended check/p
 | 2026-12-28 | 05-nlp-foundations-to-advanced/26-relation-extraction-kg | 1/3 (open) | Warm-up: unsure why EL needs mention recall (ceiling). Spotted hallucinated (vanco, causes, nephrotoxicity) triple; caught dropped years but not dropped co-founder. Open answers: named AEVS for open-IE vs queryability (it's canonicalization onto closed ontology) -> 0; temporal qualifiers right; didn't know REBEL -> 0. MC picks all correct after seeing options |
 | 2026-12-28 | 05-nlp-foundations-to-advanced/27-llm-evaluation-frameworks | 1/3 (open) | Warm-up: said coref is for synonyms (that's EL; coref resolves pronouns/nominals). Got calibration need, missed self-evaluation bias; explained toy faithfulness fooled by lexical overlap and NLI claim-split fix. Open: 'average hides failures' answered as calibration -> 0; judge pinning 'affects scores' without comparability -> 0.5; DeepEval as domain (it's CI/pytest gate) -> 0.5 |
 | 2026-12-28 | 05-nlp-foundations-to-advanced/28-long-context-evaluation | 2.5/3 (open) | Warm-up: faithfulness split target unclear (split the answer, not source); thought G-Eval adds provenance (it adds explicit eval steps). Classed 3-month antibiotic tally as multi-needle + lost-in-middle and saw NIAH insufficient; asked what depth means. Open: NoLiMa right; spec-sheet two numbers answered as 'sweep depth/length' -> 0.5; TTFT right |
+| 2026-12-28 | 05-nlp-foundations-to-advanced/29-dialogue-state-tracking | 2.5/3 (open) | Saw wipe-state loses weight/CrCl and full-history regeneration handles corrections; rule extractor on 'No Italian please, Chinese is fine' -> answered 'no escape hatch' (it returns italian: negation blindness, same as 5-02/05/17/21). Open: rules layer 'avoid serious error' too vague -> 0.5; O(n^2) cost + summarize right; confirmation flow right. Phase 5 complete |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
@@ -111,3 +112,4 @@ Scores logged before 5-25 likely overstate understanding; the open-ended check/p
 - 05-nlp-foundations-to-advanced/26-relation-extraction-kg — open IE for recall, then canonicalize relations onto a closed ontology for queryability (AEVS is the anti-hallucination pipeline, a different problem); REBEL = seq2seq that generates triples with Wikidata property ids
 - 05-nlp-foundations-to-advanced/27-llm-evaluation-frameworks — mean score hides catastrophic tail (inspect bottom 10%); self-evaluation inflates 10-20% (use another model family as judge); DeepEval = pytest/CI gate, RAGAS = RAG monitoring, G-Eval = custom rubric inside DeepEval
 - 05-nlp-foundations-to-advanced/28-long-context-evaluation — report effective retrieval length (NIAH >=90%) and effective reasoning length (multi-hop >=70%), not just the advertised window; G-Eval's gain is explicit evaluation steps
+- 05-nlp-foundations-to-advanced/29-dialogue-state-tracking — keyword slot extractors fall for negation ('No Italian' -> italian); recurring Phase 5 theme with 5-02 stopwords, 5-05 NOT_, 5-17 router, 5-21 NLI shortcut
