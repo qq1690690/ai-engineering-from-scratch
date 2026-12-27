@@ -89,6 +89,7 @@ Scores logged before 5-25 likely overstate understanding; the open-ended check/p
 | 2026-12-26 | 05-nlp-foundations-to-advanced/22-embedding-models-deep-dive | 3/3 | Picked sparse for blaKPC-2/blaNDM-1 query (BM25-vs-dense review item correct again); asked for storage math (500k x 1536 x 4B ~3.1 GB; Matryoshka 256 ~512 MB; +int8 ~128 MB) |
 | 2026-12-26 | 05-nlp-foundations-to-advanced/23-chunking-strategies-rag | 3/3 | Warm-up: picked mean-pooled cosine for ColBERT (that's dense; ColBERT = MaxSim). Saw split table makes both halves unretrievable; chose parent-document (helps) where contextual retrieval best rescues the numbers-only chunk |
 | 2026-12-26 | 05-nlp-foundations-to-advanced/24-coreference-resolution | 3/3 | Resolved 'She' -> ID consultant correctly; thought pure recency rule would also be right (nearest noun is meropenem; only person-constrained recency works) |
+| 2026-12-28 | 05-nlp-foundations-to-advanced/25-entity-linking | 2.5/3 (open) | First lesson on open-answer-first format. Warm-up: gave cataphora example for bridging. Listed only the right sense for CRE (missed creatinine 'Cre' etc. as candidates); asked for EL re-explanation; popularity bias answered as 'new terms low probability' (that's NIL/KB staleness) -> 0.5 |
 
 ## Review queue
 - 03-deep-learning-core/06-optimizers — Adam default hyperparameters (lr=1e-3, b1=0.9, b2=0.999, eps=1e-8); momentum's effective lr = lr/(1-beta)
@@ -102,3 +103,4 @@ Scores logged before 5-25 likely overstate understanding; the open-ended check/p
 - 05-nlp-foundations-to-advanced/19-subword-tokenization — BPE merges small->big by frequency; WordPiece merges by likelihood gain; Unigram starts big and prunes tokens whose removal least hurts likelihood
 - 05-nlp-foundations-to-advanced/21-nli-textual-entailment — for hallucination checks, anything not entailed is a problem: contradiction = wrong, neutral = unsupported/fabricated
 - 05-nlp-foundations-to-advanced/22-embedding-models-deep-dive — ColBERT multi-vector scores by MaxSim (each query token's best-matching doc token, summed); mean-pooled single vector is dense
+- 05-nlp-foundations-to-advanced/25-entity-linking — popularity bias = web-trained priors favor the common sense of an ambiguous mention (MS, Jordan) over the correct domain sense; distinct from NIL/new entities
